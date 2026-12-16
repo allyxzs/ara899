@@ -1,0 +1,409 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="932" height="930" viewBox="0 0 932 930">
+<rect width="932" height="930" fill="#23201d"/>
+<text x="48" y="58" font-family="Georgia,serif" font-size="34" fill="#f3e9d2">Central Suprema Criativa</text>
+<text x="48" y="90" font-family="monospace" font-size="15" fill="#b8ab8d">painel sinóptico da família 8xx · 99 agentes (800–898) · portas 8000–8980</text>
+<circle cx="86" cy="188" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="86" cy="180" r="7" fill="#e8b34b"/>
+<text x="86" y="206" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">800</text>
+<title>800 Estúdio de Imagens · Primeiros estúdios · Go · porta 8000</title>
+<circle cx="162" cy="188" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="162" cy="180" r="7" fill="#5aa9c9"/>
+<text x="162" y="206" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">801</text>
+<title>801 Estúdio de Vídeo · Primeiros estúdios · TypeScript · porta 8010</title>
+<circle cx="238" cy="188" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="238" cy="180" r="7" fill="#8fbf6f"/>
+<text x="238" y="206" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">802</text>
+<title>802 Áudio &amp; Voz · Primeiros estúdios · Python · porta 8020</title>
+<circle cx="314" cy="188" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="314" cy="180" r="7" fill="#d97b5f"/>
+<text x="314" y="206" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">803</text>
+<title>803 Música Generativa · Primeiros estúdios · Rust · porta 8030</title>
+<circle cx="390" cy="188" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="390" cy="180" r="7" fill="#e8b34b"/>
+<text x="390" y="206" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">804</text>
+<title>804 Design de Marcas · Primeiros estúdios · Go · porta 8040</title>
+<circle cx="466" cy="188" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="466" cy="180" r="7" fill="#5aa9c9"/>
+<text x="466" y="206" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">805</text>
+<title>805 Pixel Art · Primeiros estúdios · TypeScript · porta 8050</title>
+<circle cx="542" cy="188" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="542" cy="180" r="7" fill="#8fbf6f"/>
+<text x="542" y="206" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">806</text>
+<title>806 Animação · Primeiros estúdios · Python · porta 8060</title>
+<circle cx="618" cy="188" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="618" cy="180" r="7" fill="#d97b5f"/>
+<text x="618" y="206" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">807</text>
+<title>807 Roteiros · Primeiros estúdios · Rust · porta 8070</title>
+<circle cx="694" cy="188" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="694" cy="180" r="7" fill="#e8b34b"/>
+<text x="694" y="206" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">808</text>
+<title>808 Podcasts · Primeiros estúdios · Go · porta 8080</title>
+<circle cx="770" cy="188" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="770" cy="180" r="7" fill="#5aa9c9"/>
+<text x="770" y="206" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">809</text>
+<title>809 Fotografia · Primeiros estúdios · TypeScript · porta 8090</title>
+<circle cx="846" cy="188" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="846" cy="180" r="7" fill="#8fbf6f"/>
+<text x="846" y="206" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">810</text>
+<title>810 Edição de Vídeo · Tela, página e persona · Python · porta 8100</title>
+<circle cx="86" cy="264" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="86" cy="256" r="7" fill="#d97b5f"/>
+<text x="86" y="282" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">811</text>
+<title>811 Modelagem 3D · Tela, página e persona · Rust · porta 8110</title>
+<circle cx="162" cy="264" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="162" cy="256" r="7" fill="#e8b34b"/>
+<text x="162" y="282" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">812</text>
+<title>812 Game Design · Tela, página e persona · Go · porta 8120</title>
+<circle cx="238" cy="264" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="238" cy="256" r="7" fill="#5aa9c9"/>
+<text x="238" y="282" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">813</text>
+<title>813 Quadrinhos · Tela, página e persona · TypeScript · porta 8130</title>
+<circle cx="314" cy="264" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="314" cy="256" r="7" fill="#8fbf6f"/>
+<text x="314" y="282" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">814</text>
+<title>814 Tipografia Criativa · Tela, página e persona · Python · porta 8140</title>
+<circle cx="390" cy="264" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="390" cy="256" r="7" fill="#d97b5f"/>
+<text x="390" y="282" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">815</text>
+<title>815 Apresentações · Tela, página e persona · Rust · porta 8150</title>
+<circle cx="466" cy="264" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="466" cy="256" r="7" fill="#e8b34b"/>
+<text x="466" y="282" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">816</text>
+<title>816 Social Criativo · Tela, página e persona · Go · porta 8160</title>
+<circle cx="542" cy="264" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="542" cy="256" r="7" fill="#5aa9c9"/>
+<text x="542" y="282" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">817</text>
+<title>817 Avatares · Tela, página e persona · TypeScript · porta 8170</title>
+<circle cx="618" cy="264" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="618" cy="256" r="7" fill="#8fbf6f"/>
+<text x="618" y="282" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">818</text>
+<title>818 Mundos Virtuais · Tela, página e persona · Python · porta 8180</title>
+<circle cx="694" cy="264" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="694" cy="256" r="7" fill="#d97b5f"/>
+<text x="694" y="282" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">819</text>
+<title>819 Moda · Tela, página e persona · Rust · porta 8190</title>
+<circle cx="770" cy="264" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="770" cy="256" r="7" fill="#e8b34b"/>
+<text x="770" y="282" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">820</text>
+<title>820 Arquitetura Conceitual · Espaço, cena e central · Go · porta 8200</title>
+<circle cx="846" cy="264" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="846" cy="256" r="7" fill="#5aa9c9"/>
+<text x="846" y="282" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">821</text>
+<title>821 Storyboards · Espaço, cena e central · TypeScript · porta 8210</title>
+<circle cx="86" cy="340" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="86" cy="332" r="7" fill="#8fbf6f"/>
+<text x="86" y="358" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">822</text>
+<title>822 Dublagem · Espaço, cena e central · Python · porta 8220</title>
+<circle cx="162" cy="340" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="162" cy="332" r="7" fill="#d97b5f"/>
+<text x="162" y="358" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">823</text>
+<title>823 Trilha Sonora · Espaço, cena e central · Rust · porta 8230</title>
+<circle cx="238" cy="340" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="238" cy="332" r="7" fill="#e8b34b"/>
+<text x="238" y="358" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">824</text>
+<title>824 Humor &amp; Memes · Espaço, cena e central · Go · porta 8240</title>
+<circle cx="314" cy="340" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="314" cy="332" r="7" fill="#5aa9c9"/>
+<text x="314" y="358" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">825</text>
+<title>825 Poesia · Espaço, cena e central · TypeScript · porta 8250</title>
+<circle cx="390" cy="340" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="390" cy="332" r="7" fill="#8fbf6f"/>
+<text x="390" y="358" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">826</text>
+<title>826 Teatro · Espaço, cena e central · Python · porta 8260</title>
+<circle cx="466" cy="340" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="466" cy="332" r="7" fill="#d97b5f"/>
+<text x="466" y="358" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">827</text>
+<title>827 Coreografia · Espaço, cena e central · Rust · porta 8270</title>
+<circle cx="542" cy="340" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="542" cy="332" r="7" fill="#e8b34b"/>
+<text x="542" y="358" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">828</text>
+<title>828 Arte Generativa · Espaço, cena e central · Go · porta 8280</title>
+<circle cx="618" cy="340" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="618" cy="332" r="7" fill="#5aa9c9"/>
+<text x="618" y="358" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">829</text>
+<title>829 Central Criativa · Espaço, cena e central · TypeScript · porta 8290</title>
+<circle cx="694" cy="340" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="694" cy="332" r="7" fill="#8fbf6f"/>
+<text x="694" y="358" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">830</text>
+<title>830 Ilustração Editorial · Imagem impressa e movimento curto · Python · porta 8300</title>
+<circle cx="770" cy="340" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="770" cy="332" r="7" fill="#d97b5f"/>
+<text x="770" y="358" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">831</text>
+<title>831 Capas de Livros · Imagem impressa e movimento curto · Rust · porta 8310</title>
+<circle cx="846" cy="340" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="846" cy="332" r="7" fill="#e8b34b"/>
+<text x="846" y="358" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">832</text>
+<title>832 Capas de Álbuns · Imagem impressa e movimento curto · Go · porta 8320</title>
+<circle cx="86" cy="416" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="86" cy="408" r="7" fill="#5aa9c9"/>
+<text x="86" y="434" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">833</text>
+<title>833 Cartazes &amp; Lambe-lambes · Imagem impressa e movimento curto · TypeScript · porta 8330</title>
+<circle cx="162" cy="416" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="162" cy="408" r="7" fill="#8fbf6f"/>
+<text x="162" y="434" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">834</text>
+<title>834 Infográficos · Imagem impressa e movimento curto · Python · porta 8340</title>
+<circle cx="238" cy="416" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="238" cy="408" r="7" fill="#d97b5f"/>
+<text x="238" y="434" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">835</text>
+<title>835 Mapas Ilustrados · Imagem impressa e movimento curto · Rust · porta 8350</title>
+<circle cx="314" cy="416" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="314" cy="408" r="7" fill="#e8b34b"/>
+<text x="314" y="434" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">836</text>
+<title>836 Ícones &amp; Pictogramas · Imagem impressa e movimento curto · Go · porta 8360</title>
+<circle cx="390" cy="416" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="390" cy="408" r="7" fill="#5aa9c9"/>
+<text x="390" y="434" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">837</text>
+<title>837 Emojis &amp; Stickers · Imagem impressa e movimento curto · TypeScript · porta 8370</title>
+<circle cx="466" cy="416" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="466" cy="408" r="7" fill="#8fbf6f"/>
+<text x="466" y="434" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">838</text>
+<title>838 GIFs Animados · Imagem impressa e movimento curto · Python · porta 8380</title>
+<circle cx="542" cy="416" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="542" cy="408" r="7" fill="#d97b5f"/>
+<text x="542" y="434" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">839</text>
+<title>839 Cinemagraphs · Imagem impressa e movimento curto · Rust · porta 8390</title>
+<circle cx="618" cy="416" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="618" cy="408" r="7" fill="#e8b34b"/>
+<text x="618" y="434" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">840</text>
+<title>840 Stop Motion · Animação, vídeo e foto · Go · porta 8400</title>
+<circle cx="694" cy="416" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="694" cy="408" r="7" fill="#5aa9c9"/>
+<text x="694" y="434" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">841</text>
+<title>841 Marionetes Digitais · Animação, vídeo e foto · TypeScript · porta 8410</title>
+<circle cx="770" cy="416" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="770" cy="408" r="7" fill="#8fbf6f"/>
+<text x="770" y="434" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">842</text>
+<title>842 VTuber Studio · Animação, vídeo e foto · Python · porta 8420</title>
+<circle cx="846" cy="416" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="846" cy="408" r="7" fill="#d97b5f"/>
+<text x="846" y="434" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">843</text>
+<title>843 Motion Graphics · Animação, vídeo e foto · Rust · porta 8430</title>
+<circle cx="86" cy="492" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="86" cy="484" r="7" fill="#e8b34b"/>
+<text x="86" y="510" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">844</text>
+<title>844 Vinhetas &amp; Aberturas · Animação, vídeo e foto · Go · porta 8440</title>
+<circle cx="162" cy="492" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="162" cy="484" r="7" fill="#5aa9c9"/>
+<text x="162" y="510" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">845</text>
+<title>845 Letreiros de Vídeo · Animação, vídeo e foto · TypeScript · porta 8450</title>
+<circle cx="238" cy="492" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="238" cy="484" r="7" fill="#8fbf6f"/>
+<text x="238" y="510" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">846</text>
+<title>846 Legendas Criativas · Animação, vídeo e foto · Python · porta 8460</title>
+<circle cx="314" cy="492" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="314" cy="484" r="7" fill="#d97b5f"/>
+<text x="314" y="510" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">847</text>
+<title>847 Color Grading · Animação, vídeo e foto · Rust · porta 8470</title>
+<circle cx="390" cy="492" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="390" cy="484" r="7" fill="#e8b34b"/>
+<text x="390" y="510" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">848</text>
+<title>848 Restauração de Fotos · Animação, vídeo e foto · Go · porta 8480</title>
+<circle cx="466" cy="492" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="466" cy="484" r="7" fill="#5aa9c9"/>
+<text x="466" y="510" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">849</text>
+<title>849 Colorização Histórica · Animação, vídeo e foto · TypeScript · porta 8490</title>
+<circle cx="542" cy="492" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="542" cy="484" r="7" fill="#e8b34b"/>
+<text x="542" y="510" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">850</text>
+<title>850 Fotojornalismo Assistido · Retrato, cena e corpo · Go · porta 8500</title>
+<circle cx="618" cy="492" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="618" cy="484" r="7" fill="#5aa9c9"/>
+<text x="618" y="510" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">851</text>
+<title>851 Retrato Artístico · Retrato, cena e corpo · TypeScript · porta 8510</title>
+<circle cx="694" cy="492" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="694" cy="484" r="7" fill="#8fbf6f"/>
+<text x="694" y="510" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">852</text>
+<title>852 Paisagem Generativa · Retrato, cena e corpo · Python · porta 8520</title>
+<circle cx="770" cy="492" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="770" cy="484" r="7" fill="#d97b5f"/>
+<text x="770" y="510" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">853</text>
+<title>853 Cenografia · Retrato, cena e corpo · Rust · porta 8530</title>
+<circle cx="846" cy="492" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="846" cy="484" r="7" fill="#e8b34b"/>
+<text x="846" y="510" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">854</text>
+<title>854 Figurino · Retrato, cena e corpo · Go · porta 8540</title>
+<circle cx="86" cy="568" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="86" cy="560" r="7" fill="#5aa9c9"/>
+<text x="86" y="586" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">855</text>
+<title>855 Maquiagem &amp; Caracterização · Retrato, cena e corpo · TypeScript · porta 8550</title>
+<circle cx="162" cy="568" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="162" cy="560" r="7" fill="#8fbf6f"/>
+<text x="162" y="586" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">856</text>
+<title>856 Tatuagem Design · Retrato, cena e corpo · Python · porta 8560</title>
+<circle cx="238" cy="568" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="238" cy="560" r="7" fill="#d97b5f"/>
+<text x="238" y="586" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">857</text>
+<title>857 Joalheria Design · Retrato, cena e corpo · Rust · porta 8570</title>
+<circle cx="314" cy="568" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="314" cy="560" r="7" fill="#e8b34b"/>
+<text x="314" y="586" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">858</text>
+<title>858 Mobiliário Design · Retrato, cena e corpo · Go · porta 8580</title>
+<circle cx="390" cy="568" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="390" cy="560" r="7" fill="#5aa9c9"/>
+<text x="390" y="586" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">859</text>
+<title>859 Embalagens · Retrato, cena e corpo · TypeScript · porta 8590</title>
+<circle cx="466" cy="568" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="466" cy="560" r="7" fill="#8fbf6f"/>
+<text x="466" y="586" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">860</text>
+<title>860 Rótulos &amp; Etiquetas · Identidade, som e objetos · Python · porta 8600</title>
+<circle cx="542" cy="568" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="542" cy="560" r="7" fill="#d97b5f"/>
+<text x="542" y="586" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">861</text>
+<title>861 Papelaria Criativa · Identidade, som e objetos · Rust · porta 8610</title>
+<circle cx="618" cy="568" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="618" cy="560" r="7" fill="#e8b34b"/>
+<text x="618" y="586" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">862</text>
+<title>862 Identidade de Eventos · Identidade, som e objetos · Go · porta 8620</title>
+<circle cx="694" cy="568" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="694" cy="560" r="7" fill="#5aa9c9"/>
+<text x="694" y="586" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">863</text>
+<title>863 Branding Sonoro · Identidade, som e objetos · TypeScript · porta 8630</title>
+<circle cx="770" cy="568" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="770" cy="560" r="7" fill="#8fbf6f"/>
+<text x="770" y="586" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">864</text>
+<title>864 Jingles · Identidade, som e objetos · Python · porta 8640</title>
+<circle cx="846" cy="568" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="846" cy="560" r="7" fill="#d97b5f"/>
+<text x="846" y="586" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">865</text>
+<title>865 Sound Design · Identidade, som e objetos · Rust · porta 8650</title>
+<circle cx="86" cy="644" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="86" cy="636" r="7" fill="#e8b34b"/>
+<text x="86" y="662" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">866</text>
+<title>866 Foley Studio · Identidade, som e objetos · Go · porta 8660</title>
+<circle cx="162" cy="644" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="162" cy="636" r="7" fill="#5aa9c9"/>
+<text x="162" y="662" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">867</text>
+<title>867 Mixagem &amp; Masterização · Identidade, som e objetos · TypeScript · porta 8670</title>
+<circle cx="238" cy="644" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="238" cy="636" r="7" fill="#8fbf6f"/>
+<text x="238" y="662" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">868</text>
+<title>868 Karaokê Studio · Identidade, som e objetos · Python · porta 8680</title>
+<circle cx="314" cy="644" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="314" cy="636" r="7" fill="#d97b5f"/>
+<text x="314" y="662" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">869</text>
+<title>869 Samples &amp; Loops · Identidade, som e objetos · Rust · porta 8690</title>
+<circle cx="390" cy="644" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="390" cy="636" r="7" fill="#e8b34b"/>
+<text x="390" y="662" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">870</text>
+<title>870 Beatmaking · Música, palco e histórias · Go · porta 8700</title>
+<circle cx="466" cy="644" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="466" cy="636" r="7" fill="#5aa9c9"/>
+<text x="466" y="662" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">871</text>
+<title>871 DJ Assistente · Música, palco e histórias · TypeScript · porta 8710</title>
+<circle cx="542" cy="644" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="542" cy="636" r="7" fill="#8fbf6f"/>
+<text x="542" y="662" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">872</text>
+<title>872 Partituras Vivas · Música, palco e histórias · Python · porta 8720</title>
+<circle cx="618" cy="644" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="618" cy="636" r="7" fill="#d97b5f"/>
+<text x="618" y="662" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">873</text>
+<title>873 Ópera &amp; Musical · Música, palco e histórias · Rust · porta 8730</title>
+<circle cx="694" cy="644" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="694" cy="636" r="7" fill="#e8b34b"/>
+<text x="694" y="662" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">874</text>
+<title>874 Stand-up Comedy · Música, palco e histórias · Go · porta 8740</title>
+<circle cx="770" cy="644" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="770" cy="636" r="7" fill="#5aa9c9"/>
+<text x="770" y="662" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">875</text>
+<title>875 Narrativa Interativa · Música, palco e histórias · TypeScript · porta 8750</title>
+<circle cx="846" cy="644" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="846" cy="636" r="7" fill="#8fbf6f"/>
+<text x="846" y="662" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">876</text>
+<title>876 Visual Novels · Música, palco e histórias · Python · porta 8760</title>
+<circle cx="86" cy="720" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="86" cy="712" r="7" fill="#d97b5f"/>
+<text x="86" y="738" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">877</text>
+<title>877 RPG de Mesa · Música, palco e histórias · Rust · porta 8770</title>
+<circle cx="162" cy="720" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="162" cy="712" r="7" fill="#e8b34b"/>
+<text x="162" y="738" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">878</text>
+<title>878 Cartas Colecionáveis · Música, palco e histórias · Go · porta 8780</title>
+<circle cx="238" cy="720" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="238" cy="712" r="7" fill="#5aa9c9"/>
+<text x="238" y="738" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">879</text>
+<title>879 Board Games Design · Música, palco e histórias · TypeScript · porta 8790</title>
+<circle cx="314" cy="720" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="314" cy="712" r="7" fill="#8fbf6f"/>
+<text x="314" y="738" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">880</text>
+<title>880 Escape Rooms · Jogos, imersão e matéria · Python · porta 8800</title>
+<circle cx="390" cy="720" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="390" cy="712" r="7" fill="#d97b5f"/>
+<text x="390" y="738" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">881</text>
+<title>881 Caça ao Tesouro · Jogos, imersão e matéria · Rust · porta 8810</title>
+<circle cx="466" cy="720" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="466" cy="712" r="7" fill="#e8b34b"/>
+<text x="466" y="738" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">882</text>
+<title>882 Realidade Aumentada Criativa · Jogos, imersão e matéria · Go · porta 8820</title>
+<circle cx="542" cy="720" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="542" cy="712" r="7" fill="#5aa9c9"/>
+<text x="542" y="738" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">883</text>
+<title>883 Realidade Virtual Criativa · Jogos, imersão e matéria · TypeScript · porta 8830</title>
+<circle cx="618" cy="720" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="618" cy="712" r="7" fill="#8fbf6f"/>
+<text x="618" y="738" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">884</text>
+<title>884 Hologramas · Jogos, imersão e matéria · Python · porta 8840</title>
+<circle cx="694" cy="720" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="694" cy="712" r="7" fill="#d97b5f"/>
+<text x="694" y="738" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">885</text>
+<title>885 Projeção Mapeada · Jogos, imersão e matéria · Rust · porta 8850</title>
+<circle cx="770" cy="720" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="770" cy="712" r="7" fill="#e8b34b"/>
+<text x="770" y="738" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">886</text>
+<title>886 Iluminação Cênica · Jogos, imersão e matéria · Go · porta 8860</title>
+<circle cx="846" cy="720" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="846" cy="712" r="7" fill="#5aa9c9"/>
+<text x="846" y="738" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">887</text>
+<title>887 Escultura Digital · Jogos, imersão e matéria · TypeScript · porta 8870</title>
+<circle cx="86" cy="796" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="86" cy="788" r="7" fill="#8fbf6f"/>
+<text x="86" y="814" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">888</text>
+<title>888 Cerâmica &amp; Artesanato · Jogos, imersão e matéria · Python · porta 8880</title>
+<circle cx="162" cy="796" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="162" cy="788" r="7" fill="#d97b5f"/>
+<text x="162" y="814" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">889</text>
+<title>889 Bordado &amp; Têxtil · Jogos, imersão e matéria · Rust · porta 8890</title>
+<circle cx="238" cy="796" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="238" cy="788" r="7" fill="#e8b34b"/>
+<text x="238" y="814" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">890</text>
+<title>890 Origami &amp; Papercraft · Papel, cidade e galeria · Go · porta 8900</title>
+<circle cx="314" cy="796" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="314" cy="788" r="7" fill="#5aa9c9"/>
+<text x="314" y="814" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">891</text>
+<title>891 Caligrafia · Papel, cidade e galeria · TypeScript · porta 8910</title>
+<circle cx="390" cy="796" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="390" cy="788" r="7" fill="#8fbf6f"/>
+<text x="390" y="814" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">892</text>
+<title>892 Graffiti &amp; Muralismo · Papel, cidade e galeria · Python · porta 8920</title>
+<circle cx="466" cy="796" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="466" cy="788" r="7" fill="#d97b5f"/>
+<text x="466" y="814" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">893</text>
+<title>893 Arte Urbana · Papel, cidade e galeria · Rust · porta 8930</title>
+<circle cx="542" cy="796" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="542" cy="788" r="7" fill="#e8b34b"/>
+<text x="542" y="814" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">894</text>
+<title>894 Land Art · Papel, cidade e galeria · Go · porta 8940</title>
+<circle cx="618" cy="796" r="27" fill="#5aa9c9" fill-opacity="0.22" stroke="#5aa9c9" stroke-width="2"/>
+<circle cx="618" cy="788" r="7" fill="#5aa9c9"/>
+<text x="618" y="814" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">895</text>
+<title>895 Bioarte · Papel, cidade e galeria · TypeScript · porta 8950</title>
+<circle cx="694" cy="796" r="27" fill="#8fbf6f" fill-opacity="0.22" stroke="#8fbf6f" stroke-width="2"/>
+<circle cx="694" cy="788" r="7" fill="#8fbf6f"/>
+<text x="694" y="814" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">896</text>
+<title>896 Arte Sonora · Papel, cidade e galeria · Python · porta 8960</title>
+<circle cx="770" cy="796" r="27" fill="#d97b5f" fill-opacity="0.22" stroke="#d97b5f" stroke-width="2"/>
+<circle cx="770" cy="788" r="7" fill="#d97b5f"/>
+<text x="770" y="814" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">897</text>
+<title>897 Performance Art · Papel, cidade e galeria · Rust · porta 8970</title>
+<circle cx="846" cy="796" r="27" fill="#e8b34b" fill-opacity="0.22" stroke="#e8b34b" stroke-width="2"/>
+<circle cx="846" cy="788" r="7" fill="#e8b34b"/>
+<text x="846" y="814" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e9d2">898</text>
+<title>898 Curadoria de Exposições · Papel, cidade e galeria · Go · porta 8980</title>
+<circle cx="56" cy="873" r="8" fill="#e8b34b"/>
+<text x="74" y="878" font-family="monospace" font-size="15" fill="#f3e9d2">Go: 26</text>
+<circle cx="276" cy="873" r="8" fill="#5aa9c9"/>
+<text x="294" y="878" font-family="monospace" font-size="15" fill="#f3e9d2">TypeScript: 25</text>
+<circle cx="496" cy="873" r="8" fill="#8fbf6f"/>
+<text x="514" y="878" font-family="monospace" font-size="15" fill="#f3e9d2">Python: 24</text>
+<circle cx="716" cy="873" r="8" fill="#d97b5f"/>
+<text x="734" y="878" font-family="monospace" font-size="15" fill="#f3e9d2">Rust: 24</text>
+</svg>
